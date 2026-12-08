@@ -1,0 +1,6 @@
+{
+  "name": "Lexis IELTS Spelling Practice",
+  "description": "Offline single-file IELTS spelling practice app with audio dictation, memory recall, sentence blanks, letter-by-letter diffing, and spaced repetition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
